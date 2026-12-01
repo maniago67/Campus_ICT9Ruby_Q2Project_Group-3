@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Q2 Project</title>
 
-  
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <style>
@@ -15,29 +14,24 @@
 
         body {
             font-family: 'Gill Sans', 'Gill Sans MT', Calibri, sans-serif;
-            position: relative;
-            background: none;
-            z-index: 0;
+            margin: 0;
         }
 
-        body::before {
-            content: "";
+        
+        #bg-video {
             position: fixed;
             top: 0;
             left: 0;
             width: 100%;
             height: 100%;
-            background-image: url('https://images.squarespace-cdn.com/content/v1/636b5e138fd7c9613e2a8b61/b5d157ee-eab4-4d7d-aba9-b1cbb78c32a6/OBMC+Primary+Classroom.jpg');
-            background-repeat: no-repeat;
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-            filter: blur(5px);
+            object-fit: cover;
+            filter: blur(3px);
             transform: scale(1.03);
             z-index: -1;
+            pointer-events: none;
         }
 
-      
+       
         .navbar {
             padding: 10px 25px;
             box-shadow: 0 3px 8px rgba(0,0,0,0.15);
@@ -59,151 +53,187 @@
             color: #d69b00;
         }
 
-   
+       
         .navbar form .form-control {
             width: 130px;
-            height: 32px;
-            padding: 4px 8px;
-            font-size: 13px;
+            height: 35px;
+            padding: 5px 8px;
+            font-size: 14px;
         }
 
         .navbar form .btn {
-            height: 32px;
-            padding: 4px 10px;
-            font-size: 13px;
-            white-space: nowrap;
+            height: 35px;
+            padding: 5px 12px;
+            font-size: 14px;
+        }
+
+        
+        #section1 {
+            background-color: white;
+            text-align: center;
+            padding: 35px 15px;
+            margin: 0 auto;
+            width: 92%;
+        }
+
+        #section1 h1 {
+            color: #006477;
+            font-size: 55px;
+            font-weight: bold;
+            margin-top: 0;
+        }
+
+        #section1 h4 {
+            color: #006477;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        #section1 hr {
+            width: 45%;
+            margin: 20px auto;
+            border: 2px solid #006477;
         }
 
  
-        #ob {
-            height: 200px;
-            width: 200px;
-            object-fit: contain;
-            display: block;
-            margin: 30px auto 10px;
-        }
-
-   
-        h1, h4 {
-            text-align: center;
-            color: white;
-        }
-
-        h1 {
-            font-weight: bold;
-            margin-top: 10px;
-        }
-
-        h4 {
-            margin-bottom: 25px;
-        }
-
-   
         .container2 {
             background: rgba(255, 255, 230, 0.96);
             width: 75%;
-            max-width: 900px;
+            max-width: 950px;
             border-radius: 20px;
             padding: 35px;
-            margin: 25px auto;
+            margin: 25px auto 45px;
             box-shadow: 0 5px 15px rgba(0,0,0,0.25);
+            text-align: center;
         }
 
-  
-        #information, #contact {
-            font-size: 27px;
+        .container2 h2 {
+            color: #006477;
+            font-size: 35px;
             font-weight: bold;
-            color: #6b5700;
-            margin-bottom: 15px;
+            margin-bottom: 10px;
         }
 
+        .container2 h3 {
+            color: #006477;
+            font-size: 24px;
+            margin-bottom: 25px;
+        }
 
-        label {
+        .container2 p {
+            font-size: 19px;
+            line-height: 1.7;
+            color: #333;
+            margin-bottom: 18px;
+        }
+
+        .container2 hr {
+            width: 65%;
+            margin: 20px auto;
+            border: 2px solid #d6a400;
+        }
+
+   
+        .home-btn {
+            background-color: #006477;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
             font-size: 17px;
-            font-weight: 600;
-            margin-bottom: 5px;
-        }
-
-        .form-control, .form-select {
-            border: 1px solid #c9b95e;
-            border-radius: 8px;
-            padding: 10px;
-        }
-
-        .form-control:focus, .form-select:focus {
-            border-color: #e4b400;
-            box-shadow: 0 0 5px rgba(228,180,0,0.4);
-        }
-
-       
-        .form-check {
-            margin-bottom: 8px;
-        }
-
-        .form-check-input:checked {
-            background-color: #d6a400;
-            border-color: #d6a400;
-        }
-
-  
-        #submit {
-            font-size: 18px;
-            font-weight: bold;
-            padding: 12px;
-            border-radius: 10px;
+            text-decoration: none;
+            display: inline-block;
             margin-top: 10px;
         }
 
-        #submit:hover {
-            background-color: #e5b400;
+        .home-btn:hover {
+            background-color: #d69b00;
+            color: white;
         }
 
-
+       
         #footer {
+            background-color: #005d70;
+            color: white;
             text-align: center;
-            font-size: 17px;
-            font-weight: 600;
-            background: #fffde5;
-            padding: 18px;
+            padding: 30px 15px;
             margin-top: 40px;
         }
 
+        #footer h4 {
+            color: white;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
 
+        #footer p {
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+
+        #footer a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        #footer a:hover {
+            color: #ffcf55;
+            text-decoration: underline;
+        }
+
+        .footer-line {
+            border-color: rgba(255,255,255,0.5);
+            margin: 20px auto;
+            width: 80%;
+        }
+
+       
         @media screen and (max-width: 768px) {
+
             .container2 {
                 width: 92%;
                 padding: 22px;
             }
 
-            #ob {
-                height: 160px;
-                width: 160px;
+            #section1 h1 {
+                font-size: 32px;
             }
 
-            h1 {
-                font-size: 27px;
-            }
-
-            h4 {
+            #section1 h4 {
                 font-size: 19px;
             }
 
-            #information, #contact {
-                font-size: 23px;
+            .container2 h2 {
+                font-size: 27px;
+            }
+
+            .container2 h3 {
+                font-size: 21px;
+            }
+
+            .container2 p {
+                font-size: 17px;
             }
 
             .navbar-brand img {
                 width: 160px;
                 height: 55px;
             }
+
+            .navbar form {
+                margin-top: 10px;
+            }
         }
+
     </style>
 </head>
 
 <body>
 
-
+   
     <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+
         <div class="container-fluid">
 
             <a class="navbar-brand" href="#section1">
@@ -217,183 +247,132 @@
             <div class="collapse navbar-collapse" id="mynavbar">
 
                 <ul class="navbar-nav me-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="#section1">Home</a>
-                    </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="#section2">About Us</a>
+                        <a class="nav-link" href="index.html">Home</a>
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="#section3">Admissions</a>
+                        <a class="nav-link" href="page2.html">K-12 Education</a>
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="#section4">Academics</a>
+                        <a class="nav-link" href="index.html#mission">Our Mission</a>
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="#section5">Student's Life</a>
+                        <a class="nav-link" href="page3.html">Enroll Now</a>
                     </li>
-
 
                     <li class="nav-item">
-                        <a class="nav-link" href="#section6">Foundation</a>
+                        <a class="nav-link" href="page4.html">Contact Us</a>
                     </li>
 
-
-                     <li class="nav-item">
-                        <a class="nav-link" href="#section7">Campuses</a>
-                    </li>
-
-                     <li class="nav-item">
-                        <a class="nav-link" href="#section8">Community and News</a>
-                    </li>
-
-
+                   
                     <li class="nav-item">
-                        <a class="nav-link" href="#section9">Contact Us</a>
+                        <a class="nav-link" href="page5.html">Group</a>
                     </li>
+
                 </ul>
 
+                
                 <form class="d-flex">
                     <input class="form-control me-2" type="search" placeholder="Search">
-                    <button class="btn btn-warning" type="button">My Portal</button>
+                    <button class="btn btn-warning" type="button">Search</button>
                 </form>
 
             </div>
         </div>
     </nav>
 
+    
+    <video autoplay muted loop playsinline id="bg-video">
+        <source src="school.mp4" type="video/mp4">
+    </video>
 
+  <br>
     <div id="section1">
 
-        <img src="https://files.orangeapps.ph/disk001/School_Files/1/school-65/school_profile/1789004299-2727.png" id="ob" alt="OBMC School Logo">
+        <h1>O.B. Montessori Center</h1>
 
-        <h1>OBMC Student Enrollment Form</h1>
-        <h4>Fill this form out to enroll for the upcoming school year!</h4>
+        <hr>
+
+        <h4>A DIAMOND LEGACY OF LEARNING</h4>
 
     </div>
 
+    <div class="container2" id="about">
 
-    <div class="container2" id="section5">
+        <h2>A Diamond Legacy of Learning</h2>
 
-        <form action="#" method="post">
+        <hr>
 
-          
-            <div class="row g-3">
+        <h3>Welcome to Operation Brotherhood Montessori Center!</h3>
 
-                <div class="col-12">
-                    <h2 id="information">Student's Information</h2>
-                </div>
+        <p>
+            O.B. Montessori Center is a progressive, co-educational school
+            in the Philippines that provides quality education from
+            Pre-Kindergarten to Grade 12. Celebrating 60 years of educational excellence, OBMC continues to inspire students to become responsible, independent,
+            and lifelong learners. Rooted in the Montessori tradition, the school encourages students to explore their interests, develop their abilities, and discover their potential through meaningful learning experiences.
+        </p>
 
-                <div class="col-md-6">
-                    <label for="fname">First Name:</label>
-                    <input type="text" id="fname" class="form-control" name="fname" placeholder="e.g. Juan" required>
-                </div>
+        <hr>
 
-                <div class="col-md-6">
-                    <label for="lname">Last Name:</label>
-                    <input type="text" id="lname" class="form-control" name="lname" placeholder="e.g. Dela Cruz" required>
-                </div>
+        
+        <h2 id="mission">Our Mission</h2>
 
-                <div class="col-md-4">
-                    <label for="birthday">Birthday:</label>
-                    <input type="date" id="birthday" class="form-control" name="birthday" required>
-                </div>
+        <p>
+            Our mission is to develop self-reliant, productive, and
+            responsible individuals who are prepared to succeed,
+            lead, and contribute positively to society.
+        </p>
 
-                <div class="col-md-4">
-                    <label for="gender">Gender:</label>
-                    <select id="gender" class="form-select" name="gender" required>
-                        <option value="" selected disabled>Select gender...</option>
-                        <option value="Male">Male</option>
-                        <option value="Female">Female</option>
-                    </select>
-                </div>
+        <p>
+            Through a holistic approach to education, we aim to nurture
+            every student's intellectual, social, emotional, and
+            practical skills.
+        </p>
 
-                <div class="col-md-4">
-                    <label for="grade">Grade Level:</label>
-                    <select id="grade" class="form-select" name="grade" required>
-                        <option value="" selected disabled>Select level...</option>
-                        <option value="7">Grade 7</option>
-                        <option value="8">Grade 8</option>
-                        <option value="9">Grade 9</option>
-                        <option value="10">Grade 10</option>
-                    </select>
-                </div>
-
-            </div>
-
-            <hr class="my-4">
-
-           
-            <div class="row g-3">
-
-                <div class="col-12">
-                    <h2 id="contact">Contact Details</h2>
-                </div>
-
-                <div class="col-md-6">
-                    <label for="email">Email Address:</label>
-                    <input type="email" id="email" class="form-control" name="email" placeholder="name@gmail.com" required>
-                </div>
-
-                <div class="col-md-6">
-                    <label for="contact-number">Contact Number:</label>
-                    <input type="tel" id="contact-number" class="form-control" name="contact" placeholder="+63 123456789" required>
-                </div>
-
-            </div>
-
-            <hr class="my-4">
-
-           
-            <div class="mb-3">
-
-                <label class="mb-2">Mode of Learning:</label>
-
-                <div class="form-check">
-                    <input type="radio" id="online" name="learning" value="online" class="form-check-input" required>
-                    <label for="online" class="form-check-label">Online</label>
-                </div>
-
-                <div class="form-check">
-                    <input type="radio" id="ff" name="learning" value="face-to-face" class="form-check-input">
-                    <label for="ff" class="form-check-label">Face-to-Face</label>
-                </div>
-
-            </div>
-
-           
-            <div class="form-check mb-3">
-
-                <input type="checkbox" id="confirmation" name="confirm" value="yes" class="form-check-input" required>
-
-                <label for="confirmation" class="form-check-label">
-                    I confirm that the information provided is true and complete.
-                </label>
-
-            </div>
-
-      
-            <div class="text-center">
-                <button class="btn btn-warning w-100" type="submit" id="submit">
-                    Submit!
-                </button>
-            </div>
-
-        </form>
+        <a href="page2.html" class="home-btn">Explore Programs & Enrollment</a>
 
     </div>
 
     
+    <div class="container2" id="enroll">
+
+        <h2>Be Part of the OBMC Community!</h2>
+
+        <p>
+            Begin your educational journey with O.B. Montessori Center.
+            Discover opportunities to learn, grow, and develop your
+            full potential.
+        </p>
+
+        <p>
+            We look forward to welcoming you to our school community!
+        </p>
+
+        <a href="index.html" class="home-btn">Back to Home</a>
+
+    </div>
+
+   
     <footer id="footer">
-        © 2026 O.B. Montessori Center. All Rights Reserved.
+
+        <h4>O.B. Montessori Center</h4>
+
+        <p>A Diamond Legacy of Learning</p>
+
+        <hr class="footer-line">
+
+       
+        <p>© 2026 O.B. Montessori Center. All Rights Reserved.</p>
+
+        <p>Providing meaningful education and building a brighter future.</p>
+
     </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>
-
-
